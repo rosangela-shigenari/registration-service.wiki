@@ -74,6 +74,9 @@ A aplicação utiliza **Kafka** (AWS MSK) como solução de mensageria para gara
      - Envia o e-mail de notificação informando que existe um cadastro pendente (o projeto tem apenas o disparo de um log, que pode ser visualizado no AWS CloudWatch).
      - Atualiza o registro correspondente no PostgreSQL para o status **`PROCESSED`**.
 
+A estrutura da tabela no Postgres fica da seguinte forma:
+<img width="949" height="244" alt="image" src="https://github.com/user-attachments/assets/695862af-d5a5-4ca3-b2b6-6cef44be99ce" />
+
 ---
 
 ### Diagrama do Fluxo

@@ -1,4 +1,4 @@
-Esta página descreve a infraestrutura completa da aplicação de cadastro com notificações por e-mail. O objetivo é apresentar os componentes que suportam a aplicação, como eles se relacionam e como são provisionados, incluindo:
+Esta página descreve a infraestrutura (gerada por [Terraform](https://github.com/rosangela-shigenari/aws-terraform)) completa da aplicação de cadastro com notificações por e-mail. O objetivo é apresentar os componentes que suportam a aplicação, como eles se relacionam e como são provisionados, incluindo:
 
 - Deploy automatizado via **CI/CD**  
 - Exposição da API via **API Gateway**  

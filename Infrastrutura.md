@@ -42,12 +42,18 @@ O processo de CI/CD é totalmente automatizado via **GitHub Actions**. O workflo
      /actuator/health
      ```
 
-   - Apenas containers saudáveis recebem tráfego.  
+   - Apenas containers saudáveis recebem tráfego. 
+
 
 ---
 ## Github workflow
 
 <img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/59297fac-3d5a-485c-afcb-d270d8c87a1b" />
+
+
+Task gerada com a nova imagem no ECS
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/b9cc1c62-8f7c-4720-b260-47155b6d98b2" />
+
 
 ## Fluxo do Deploy (CI/CD)
 

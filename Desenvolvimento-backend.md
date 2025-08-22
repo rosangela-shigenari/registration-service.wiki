@@ -19,7 +19,7 @@ A organização do código está centralizada no pacote `com.itau.registration` 
 
 <img width="376" height="542" alt="image" src="https://github.com/user-attachments/assets/bd3acc7b-e477-483b-8cdd-72190614cb22" />
 
-## 🏗️ Camadas e Responsabilidades
+## Camadas e Responsabilidades
 
 ### **Adapter (Interfaces com o mundo externo)**
 - **in**
@@ -53,7 +53,7 @@ A organização do código está centralizada no pacote `com.itau.registration` 
 - `RegistrationApplication`: Classe central do domínio.  
 
 
-# 11. Fluxo de Dados
+# Fluxo de Dados
 
 A aplicação utiliza **Kafka** (AWS MSK) como solução de mensageria para garantir comunicação assíncrona entre a API e o serviço de notificação por e-mail.  
 
@@ -124,7 +124,7 @@ Configuração aplicada:
 
 <img width="1100" height="360" alt="image" src="https://github.com/user-attachments/assets/872d5e9d-57be-4860-9b97-f61892c30912" />
 
-## 12. Executando o Ambiente Local
+## Executando o Ambiente Local
 
 Para facilitar o desenvolvimento e os testes, este projeto inclui um arquivo **`docker-compose.yml`** que provisiona os serviços necessários localmente:  
 

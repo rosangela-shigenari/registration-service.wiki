@@ -2,7 +2,7 @@
 
 Este projeto consiste em desenvolver uma **API REST** que permite cadastrar, consultar, atualizar e excluir dados pessoais, com notificação por e-mail para aprovação de cadastros pendentes. A API segue **arquitetura hexagonal**, é **conteinerizada** e preparada para **observabilidade**, testes e deployment em ambiente cloud.
 
-## 2. Requisitos Funcionais
+## Requisitos Funcionais
 
 A API expoe os seguintes endpoints:
 
